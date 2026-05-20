@@ -1,0 +1,22 @@
+name: vss_crash_event
+description: Pure-Dart typed data classes for vehicle crash/impact events, modelled on COVESA Vehicle Signal Specification (VSS) vocabulary. JSON round-trip, zero rendering dependencies.
+version: 0.1.0
+homepage: https://github.com/aki1770-del/vss_crash_event
+repository: https://github.com/aki1770-del/vss_crash_event
+issue_tracker: https://github.com/aki1770-del/vss_crash_event/issues
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+
+dev_dependencies:
+  test: ^1.24.0
+  lints: ^4.0.0
+
+topics:
+  - vss
+  - covesa
+  - automotive
+  - safety
+  - telemetry
